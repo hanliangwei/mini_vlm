@@ -6,6 +6,7 @@ Stage 2（指令微调）：通过训练Projector和微调LLM让模型可以具�
 
 本地已有两阶段训练权重。**只想试用模型，可以直接运行 `test_sft.py`，无需准备训练集或重新训练。**
 
+![数据流](asset/data_flow.png)
 ## 环境安装
 
 ```powershell
